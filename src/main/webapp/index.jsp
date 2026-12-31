@@ -149,6 +149,71 @@ html[data-theme='dark']{--ink:#f1eff8;--muted:#aaa5ba;--paper:#151321;--line:#33
 html[data-theme='dark'] body{background:radial-gradient(ellipse at 8% 18%,#29213e 0,transparent 30%),var(--paper);color:var(--ink)}html[data-theme='dark'] header{background:#151321ed;border-color:#332e43}html[data-theme='dark'] .search,html[data-theme='dark'] .icon-btn,html[data-theme='dark'] .category,html[data-theme='dark'] .product,html[data-theme='dark'] .review,html[data-theme='dark'] .filter,html[data-theme='dark'] .sort{background:#211d30;border-color:#39334c;color:#f1eff8}html[data-theme='dark'] .benefit{border-color:#332e43}html[data-theme='dark'] .benefit i,html[data-theme='dark'] .category i{background:#34294c;color:#c6b5ff}html[data-theme='dark'] .filter.active,html[data-theme='dark'] .filter:hover{background:#b49aff;border-color:#b49aff;color:#201a31}html[data-theme='dark'] .add{background:#302941;border-color:#44395b;color:#f1eff8}html[data-theme='dark'] .add:hover{background:#b49aff;color:#201a31}html[data-theme='dark'] .deal{background:#29233b}html[data-theme='dark'] .deal-copy p{color:#c4bfd0}html[data-theme='dark'] .time{background:#39314d;color:#fff}html[data-theme='dark'] .footer-bottom{border-color:#332e43}html[data-theme='dark'] .mobile-nav{background:#211d30;border-color:#39334c}html[data-theme='dark'] .mobile-nav a{color:#f1eff8}
 @media(max-width:720px){.hero-panel{min-height:465px;border-radius:10px}.hero-copy{padding:44px 25px}.hero h1{font-size:clamp(43px,12vw,61px)}.section{padding:38px 0}.announcement{padding:20px 12px}}
 
+
+/* NexusShop visual refresh — forest, ivory and warm copper */
+:root{--ink:#18231f;--muted:#69766f;--paper:#f5f3ec;--line:#e2e5dc;--brand:#b66b45;--brand2:#965235;--shadow:0 18px 50px #18332816;--max:1260px}
+body{background:var(--paper);font-family:"DM Sans",sans-serif}
+.announcement{background:linear-gradient(115deg,#142a22,#244638 55%,#142a22);padding:23px 16px 20px}
+.offer-kicker{color:#e8c69a;letter-spacing:.32em}
+.offer-headline{font-family:"Playfair Display",serif;letter-spacing:-.045em}
+.offer-headline span{color:#f0c78b;text-shadow:0 5px 28px #e7b66b44}
+.offer-cta{background:#c17a50;border-radius:7px;padding:11px 19px;letter-spacing:.12em}
+header{background:#f5f3ecef;border-bottom:1px solid #dfe4da}
+.brand{font-family:"Playfair Display",serif;font-size:25px;letter-spacing:-.7px}
+.brand i{background:#244638;border-radius:10px}
+.brand em{color:#b66b45}
+nav{color:#53645a}
+nav a:hover,.link{color:#a45d3d}
+.search{background:#fff;border-color:#dfe4da}
+.icon-btn{border-color:#dfe4da}
+.icon-btn:hover{background:#244638}
+.hero{padding-top:27px}
+.hero-panel{min-height:535px;border-radius:8px;background:#1d392e;box-shadow:var(--shadow)}
+.hero-panel:before{background:linear-gradient(90deg,#10271feF 0%,#10271fc4 44%,#10271f16 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.hero-copy{max-width:700px;padding:76px 7%}
+.eyebrow,.kicker{color:#b66b45;letter-spacing:.2em}
+.hero .eyebrow{color:#e8c69a}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(48px,6.4vw,78px);font-weight:700;letter-spacing:-2.5px;line-height:1.02}
+.hero h1 span{color:#e7bd83}
+.hero p{font-size:14px;max-width:450px}
+.primary{background:#b66b45;border-radius:7px}
+.primary:hover{background:#965235}
+.benefit i{background:#e7ece3;color:#31513f;border-radius:10px}
+.section h2{font-family:"Playfair Display",serif;font-size:clamp(29px,3.4vw,39px);letter-spacing:-.7px}
+.category,.product,.review{border-color:#e1e5dc;border-radius:9px;box-shadow:0 5px 20px #1b33200a}
+.category:hover,.product:hover{border-color:#c89b7d;box-shadow:var(--shadow)}
+.category i{background:#edf0e8;color:#31513f;border-radius:12px}
+.filter{border-radius:7px}
+.filter.active,.filter:hover{background:#244638;border-color:#244638}
+.product .photo{background:#e9e9e1}
+.tag{border-radius:4px}
+.tag.sale{background:#b66b45}
+.wish{border-radius:8px}
+.add{border-radius:6px;background:#f0f1eb}
+.add:hover{background:#244638}
+.editorial-card{border-radius:9px}
+.deal{background:#e7ece3;border-radius:9px}
+.deal-copy h2{font-family:"Playfair Display",serif;font-size:clamp(32px,4vw,46px)}
+.time{border-radius:5px}
+.newsletter{background:#1d392e;border-radius:9px}
+.newsletter h2{font-family:"Playfair Display",serif;font-size:31px}
+footer{background:#f0eee6;margin-top:22px}
+.footer-col a:hover{color:#a45d3d}
+.toast{border-radius:7px;background:#1d392e}
+html[data-theme="dark"]{--ink:#f0f2ed;--muted:#aeb9af;--paper:#111a16;--line:#2b3a31;--brand:#d18a61;--brand2:#b66b45;--shadow:0 18px 50px #0005}
+html[data-theme="dark"] header{background:#111a16ed;border-bottom-color:#2b3a31}
+html[data-theme="dark"] .search,html[data-theme="dark"] .icon-btn,html[data-theme="dark"] .category,html[data-theme="dark"] .product,html[data-theme="dark"] .review,html[data-theme="dark"] .filter,html[data-theme="dark"] .sort{background:#1b2921;color:#f0f2ed;border-color:#304237}
+html[data-theme="dark"] .benefit i,html[data-theme="dark"] .category i{background:#293c30;color:#e1b18b}
+html[data-theme="dark"] .filter.active,html[data-theme="dark"] .filter:hover{background:#d18a61;border-color:#d18a61;color:#18231f}
+html[data-theme="dark"] .deal{background:#24372b}
+html[data-theme="dark"] .deal-copy p{color:#c3cec4}
+html[data-theme="dark"] .time{background:#304438;color:#f0f2ed}
+html[data-theme="dark"] footer{background:#151f19}
+html[data-theme="dark"] .add{background:#26372c;border-color:#3a5040;color:#f0f2ed}
+html[data-theme="dark"] .mobile-nav{background:#1b2921;border-color:#304237}
+html[data-theme="dark"] .mobile-nav a{color:#f0f2ed}
+@media(max-width:720px){.hero-panel{min-height:455px;border-radius:8px}.hero-copy{padding:45px 25px}.announcement{padding:19px 12px}.hero h1{font-size:clamp(43px,12vw,62px)}}
+
 </style>
 </head>
 <body>
