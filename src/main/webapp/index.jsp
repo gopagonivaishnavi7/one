@@ -60,6 +60,78 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* NexusShop visual refresh: editorial layout, softer surfaces and clearer hierarchy */
+:root{--ink:#182321;--muted:#687772;--paper:#f4f6f2;--line:#e1e8e1;--brand:#147d68;--brand2:#0d6655;--shadow:0 18px 50px #173b3018}
+body{background:radial-gradient(ellipse at 85% 8%,#e5efe8 0,transparent 30%),var(--paper)}
+.announcement{background:linear-gradient(115deg,#102e2a,#174c40 55%,#102e2a);padding:24px 14px 21px}
+.offer-kicker{color:#b9e5d5}
+.offer-headline span{color:#c4f0d7;text-shadow:0 4px 28px #91e8c455}
+.offer-cta{background:#d7f4e5;color:#164638;border-radius:8px;padding:11px 19px}
+.offer-cta:hover{background:#fff}
+header{background:#f4f6f2e8;border-bottom:1px solid #dce5dd}
+.header{height:82px}
+.brand{font-size:25px;letter-spacing:-1.4px}
+.brand i{background:#147d68;border-radius:10px}
+.search{background:#fff;border-color:#dce5dd;border-radius:12px}
+.icon-btn{border-radius:12px;background:#fff;border-color:#dce5dd}
+.icon-btn:hover{background:#147d68;border-color:#147d68;color:#fff}
+.hero{padding:25px 0 12px}
+.hero-panel{min-height:535px;border-radius:10px;background:#183b32}
+.hero-panel:before{background:linear-gradient(90deg,#102b25f2 0%,#102b25c9 48%,#102b2515 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.hero-copy{padding:70px 7%}
+.eyebrow{color:#b9e5d5;letter-spacing:.22em}
+.hero h1{font:700 clamp(46px,6.5vw,78px)/1.02 "Playfair Display",serif;letter-spacing:-2.4px}
+.hero h1 span{color:#a9e4c8;font-style:italic}
+.hero p{font-size:15px;max-width:450px}
+.primary{background:#147d68;border-radius:8px}
+.primary:hover{background:#0d6655}
+.hero-note{margin-top:28px}
+.benefits{padding:20px 0 30px}
+.benefit{border-right-color:#dce5dd}
+.benefit i{background:#e4f1e9;color:#147d68;border-radius:11px}
+.section{padding:52px 0}
+.section h2{font:700 clamp(28px,3.3vw,39px)/1.12 "Playfair Display",serif;letter-spacing:-.8px}
+.kicker{color:#147d68;letter-spacing:.2em}
+.category{border-radius:10px;padding:22px 10px;box-shadow:0 4px 18px #173b3008}
+.category i{background:#e8f3ec;color:#147d68;border-radius:12px}
+.category:hover{border-color:#91c7b0;box-shadow:var(--shadow)}
+.filter{border-radius:8px}
+.filter.active,.filter:hover{background:#183b32;border-color:#183b32}
+.sort{border-radius:8px}
+.product{border-radius:10px;box-shadow:0 4px 18px #173b3008}
+.product:hover{box-shadow:var(--shadow)}
+.photo{background:#e8ede8}
+.tag{border-radius:5px}
+.tag.sale{background:#147d68}
+.wish{border-radius:9px}
+.add{border-radius:7px;background:#edf3ee;border-color:#e1e8e1;color:#194438}
+.add:hover{background:#147d68;border-color:#147d68}
+.editorial-card{border-radius:10px}
+.editorial-copy h3{font:700 29px "Playfair Display",serif}
+.deal{background:#e3eee6;border-radius:10px}
+.deal-copy h2{font:700 clamp(30px,4vw,45px)/1.08 "Playfair Display",serif}
+.time{border-radius:6px}
+.review{border-radius:10px;box-shadow:0 4px 18px #173b3008}
+.newsletter{border-radius:10px;background:#183b32}
+.newsletter input{border-radius:7px}
+footer{padding-top:48px}
+.footer-bottom{border-color:#dce5dd}
+.toast{border-radius:8px}
+html[data-theme="dark"]{--ink:#edf5f0;--muted:#a5b5ad;--paper:#101916;--line:#293a32;--brand:#65c7a3;--brand2:#42ad87;--shadow:0 18px 50px #0006}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 85% 8%,#1b352b 0,transparent 32%),var(--paper)}
+html[data-theme="dark"] header{background:#101916eF;border-bottom-color:#293a32}
+html[data-theme="dark"] .search,html[data-theme="dark"] .icon-btn,html[data-theme="dark"] .category,html[data-theme="dark"] .product,html[data-theme="dark"] .review,html[data-theme="dark"] .filter,html[data-theme="dark"] .sort{background:#1a2721;border-color:#304238;color:#edf5f0}
+html[data-theme="dark"] .benefit{border-color:#293a32}
+html[data-theme="dark"] .benefit i,html[data-theme="dark"] .category i{background:#263c31;color:#8de0bb}
+html[data-theme="dark"] .filter.active,html[data-theme="dark"] .filter:hover{background:#65c7a3;border-color:#65c7a3;color:#102019}
+html[data-theme="dark"] .add{background:#26372e;border-color:#3a5144;color:#edf5f0}
+html[data-theme="dark"] .add:hover{background:#65c7a3;color:#102019}
+html[data-theme="dark"] .deal{background:#20382c}
+html[data-theme="dark"] .time{background:#2a4436}
+html[data-theme="dark"] .footer-bottom{border-color:#293a32}
+@media(max-width:720px){.hero-panel{min-height:460px;border-radius:9px}.hero-copy{padding:42px 25px}.hero h1{font-size:clamp(42px,12vw,58px)}.section{padding:37px 0}.announcement{padding:20px 12px}.offer-headline span{font-size:clamp(64px,17vw,100px)}}
+
 </style>
 </head>
 <body>
@@ -71,7 +143,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 <div class="tools"><label class="search" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Find your favourite"></label><button class="icon-btn" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme"><i class="fa-solid fa-moon"></i></button><button class="icon-btn" id="wishlistTop" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button><button class="icon-btn" id="cartButton" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="count" id="cartCount">0</span></button></div>
 </div><nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="#top">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#story">Our edit</a><a href="#reviews">Reviews</a></nav></header>
 <main id="top">
-<section class="hero"><div class="container"><div class="hero-panel"><div class="hero-copy"><span class="eyebrow">THE GOOD THINGS EDIT · 2026</span><h1>Find your<br>next <span>favourite.</span></h1><p>Thoughtful finds, everyday icons and little luxuries. Explore a collection made to make the everyday feel a little more special.</p><a class="btn primary" href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a><div class="hero-note">✦ &nbsp; Loved by <strong>12k+ happy shoppers</strong></div></div></div></div></section>
+<section class="hero"><div class="container"><div class="hero-panel"><div class="hero-copy"><span class="eyebrow">THE NEXUSSHOP EDIT · FIND YOUR EVERYDAY</span><h1>Curated for<br>your <span>everyday.</span></h1><p>Thoughtful finds, everyday icons and little luxuries. Explore a collection made to make the everyday feel a little more special.</p><a class="btn primary" href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a><div class="hero-note">✦ &nbsp; Loved by <strong>12k+ happy shoppers</strong></div></div></div></div></section>
 <div class="container benefits"><div class="benefit"><i class="fa-solid fa-truck-fast"></i><div><strong>Free delivery</strong><small>On orders over $50</small></div></div><div class="benefit"><i class="fa-solid fa-arrow-rotate-left"></i><div><strong>Easy returns</strong><small>30-day return window</small></div></div><div class="benefit"><i class="fa-solid fa-shield-heart"></i><div><strong>Secure checkout</strong><small>Your details stay safe</small></div></div><div class="benefit"><i class="fa-solid fa-headset"></i><div><strong>Here to help</strong><small>Friendly customer care</small></div></div></div>
 <section class="section" id="categories"><div class="container"><div class="section-head"><div><span class="kicker">A WORLD OF GOOD FINDS</span><h2>Shop by category</h2><p class="sub">A little inspiration for whatever you're into.</p></div><a class="link" href="#products">Explore all →</a></div><div class="categories" id="categoryGrid"></div></div></section>
 <section class="section" id="products"><div class="container"><div class="section-head"><div><span class="kicker">PICKED FOR YOU</span><h2>The latest & greatest</h2><p class="sub">Good design, great quality, and pieces you'll reach for again.</p></div><a class="link" href="#products" id="clearFilters">See everything →</a></div><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="All">All finds</button><button class="filter" data-filter="Fashion">Fashion</button><button class="filter" data-filter="Tech">Tech</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Home">Home</button></div><select class="sort" id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div><div class="products" id="productGrid" aria-live="polite"></div></div></section>
